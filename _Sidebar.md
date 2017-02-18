@@ -4,4 +4,4 @@
     - [Sprint 0](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-0)
     - [Sprint 1](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-1)
     - [Sprint 2]()
-    - [Sprint 3]()
+    - [Sprint 3](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-3)
