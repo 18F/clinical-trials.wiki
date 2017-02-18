@@ -1,6 +1,6 @@
 # [Wiki home]()
 * [Research plan](https://github.com/MelissaBraxton/clinical-trials/wiki/Research-plan)
-* [Research sprints]
+* Research sprints
     - [Sprint 0]()
     - [Sprint 1](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-1)
     - [Sprint 2]()
