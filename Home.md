@@ -3,4 +3,4 @@ Welcome! This wiki houses the 18F ClinicalTrials.gov team's research, design, an
 ##Key Documents 
 * Project brief
 * Research plan
-* Other research documents are organized by sprint. 
+* Other research documents are organized by sprint
