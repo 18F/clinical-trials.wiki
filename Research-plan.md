@@ -28,7 +28,7 @@ This is a place to dump research questions and notes — We will put more define
 
 ## Things we'd like to know about the site:
 * Can people find what they care about?
-* What questions does the site raise for users (at various levels of savviness)?
+* What questions does the site raise for users?
 * Which terms do users understand? Which ones create confusion?
 
 
