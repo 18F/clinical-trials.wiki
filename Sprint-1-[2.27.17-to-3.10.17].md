@@ -1,6 +1,6 @@
 # Goals/questions
 
-The goal of the interviews in sprint 1 is to answer the following questions for different types of users: 
+The goal of the interviews in Sprint 1 is to answer the following questions for different types of users: 
 * What are the key tasks that users intend to complete when they visit ClinicalTrials.gov? 
 * What information do they need? How do they get it?
 * What problems do they run into? 
