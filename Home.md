@@ -1,7 +1,7 @@
 Welcome! This wiki houses the 18F ClinicalTrials.gov team's research, design, and planning documentation.
 
 ##Key Documents 
-* Project brief
+* [Project brief](https://docs.google.com/document/d/17Hqkqt78AuSnSew9uDt3kHLHJhB8c-zgJPCvtqSD3RY/edit#heading=h.hsspui4dp2vd)
 * [Research plan](https://github.com/18F/clinical-trials/wiki/Research-plan)
 * Other research documents are organized by sprint
 * [Directions to NIH/NLM](https://github.com/18F/clinical-trials/wiki/Directions-to-NIH-NLM)
