@@ -15,3 +15,9 @@ The 21st Century Cures Act mentions receiving recommendations within 90 day with
 * **(j)(3)(I)(i) Regulations** - Not later than 18 months after September 27, 2007, the Secretary shall by regulation determine the best method for including in the registry and results data bank appropriate results information on serious adverse and frequent adverse events for applicable clinical trials described in subparagraph (C) in a manner and form that is *useful and not misleading to patients*, physicians, and scientists.
 * **(j)(3)(I)(iv) Posting of other information** - In carrying out clause (iii), the Secretary shall, in consultation with experts in risk communication, post with the tables information to *enhance patient understanding and to ensure such tables do not mislead patients or the lay public*.
 * **(j)(5)(E)(vi) Compliance searches** - The Director of NIH shall provide that the public *may easily search the registry and results data bank* for entries that include notices required under this subparagraph.
+
+## Final Rule
+* [Clinical Trials Registration and Results Information Submission - Final Rule](https://www.federalregister.gov/documents/2016/09/21/2016-22129/clinical-trials-registration-and-results-information-submission)
+* [HHS press release announcing the Final Rule](https://www.nih.gov/news-events/news-releases/hhs-takes-steps-provide-more-information-about-clinical-trials-public)
+* [NIH Policy on the Dissemination of NIH-Funded Clinical Trial Information](https://www.federalregister.gov/documents/2016/09/21/2016-22379/nih-policy-on-the-dissemination-of-nih-funded-clinical-trial-information)
+* [Public comments on the final rule](http://osp.od.nih.gov/sites/default/files/resources/Clinical%20Trials%20Dissemination%20Policy%20Combined%20Comments_2.0.pdf) (412-page pdf)
