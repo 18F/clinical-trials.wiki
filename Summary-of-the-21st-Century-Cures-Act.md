@@ -20,4 +20,3 @@ The 21st Century Cures Act mentions receiving recommendations within 90 day with
 * [Clinical Trials Registration and Results Information Submission - Final Rule](https://www.federalregister.gov/documents/2016/09/21/2016-22129/clinical-trials-registration-and-results-information-submission)
 * [HHS press release announcing the Final Rule](https://www.nih.gov/news-events/news-releases/hhs-takes-steps-provide-more-information-about-clinical-trials-public)
 * [NIH Policy on the Dissemination of NIH-Funded Clinical Trial Information](https://www.federalregister.gov/documents/2016/09/21/2016-22379/nih-policy-on-the-dissemination-of-nih-funded-clinical-trial-information)
-* [Public comments on the final rule](http://osp.od.nih.gov/sites/default/files/resources/Clinical%20Trials%20Dissemination%20Policy%20Combined%20Comments_2.0.pdf) (412-page pdf)
