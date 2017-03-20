@@ -1,6 +1,6 @@
 Welcome! This wiki houses the 18F ClinicalTrials.gov team's research, design, and planning documentation.
 
-##Key Documents 
+## Key Documents 
 * [Project brief](https://docs.google.com/document/d/17Hqkqt78AuSnSew9uDt3kHLHJhB8c-zgJPCvtqSD3RY/edit#heading=h.hsspui4dp2vd)
 * [Research plan](https://github.com/18F/clinical-trials/wiki/Research-plan)
 * [Summary of the 21st Century Cures Act](https://github.com/18F/clinical-trials/wiki/Summary-of-the-21st-Century-Cures-Act)
