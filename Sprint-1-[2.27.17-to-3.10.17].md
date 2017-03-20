@@ -14,8 +14,11 @@ The focus of this sprint is to articulate key user scenarios and tasks for the u
 * 45-60 minute remote interviews and observations (20-30 minute semi-structured interviews followed by observation of users interacting with the site)
 * Sessions recorded via Adobe Connect
 
-#Metrics
+# Metrics
 N/A
 
-#Script
+# Script
 Interview script is available [here](https://docs.google.com/document/d/1XyzbYgJvkHHtoN16MPwnC4QQ3cVNF1JJan-Aqj86FQs/edit).
+
+# Results summary
+Whiteboard of interim findings prioritized in collaboration with partners can be found [here](https://new.boardthing.com/board/58cacaf90fcb60f20021dc53).
