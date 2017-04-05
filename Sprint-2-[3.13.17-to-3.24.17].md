@@ -42,9 +42,6 @@ Available [here]
 * What problems are the most severe? _More below_
 
 ## Homepage content and interaction
-Users commented that the new home page was very clear. We asked people to first look at the legacy site, and the tell us what they though it meant or a study to be listed there. Several people had clear misconceptions when looking at the legacy site which were subsequently cleared up when they looked at the new homepage.  While many people felt that the task based navigation was very clear in communicating what they could do there, several indicated that the precise text of the button labels could be more clear. One of the things we tried was not having search on the landing page, but having it one layer deep in the IA. This felt like a risky approach, as we know that search is user's primary task when coming to the site, but we were trying to balance this user need with the business need of the NLM needing users to understand what the site is for and what users can find there before diving in. The risk was frustrating users by requiring a click before they could get to search, but we did not observe users becoming confused or frustrated. Feedback on the new homepage was overwhelmingly positive. 
-
-_INSERT QUOTES_
 
 ## Search results
 
