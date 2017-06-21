@@ -1,5 +1,16 @@
 Welcome! This wiki houses the 18F ClinicalTrials.gov team's research, design, and planning documentation.
 
+## Background
+
+18F is partnering with the National Library of Medicine (NLM) at the National Institute of Health (NIH) to conduct user research to identify alignment and discrepancies between the new ClinicalTrials.gov website and the needs and expectations of its users and stakeholders, ultimately providing recommendations on how NLM could better serve their multi-faceted user community. As part of this effort, we’re interviewing people who have experience with clinical trials, developing prototypes, and testing our assumptions in usability sessions.
+
+## Approach
+
+ClinicalTrials.gov is a resource that that provides patients, family members, healthcare professionals, researchers, and the public access to information on publicly and privately supported clinical studies on a wide range of diseases and conditions around the world. 
+
+ClinicalTrials.gov faces a number of challenges due to the very diverse community with varying needs and perspectives and the set of legal, regulatory, and scientific constraints within which it operates. Additionally, there is a mismatch between user expectations and possible services within these constraints.
+
+
 ## Key Documents 
 * [Project brief](https://docs.google.com/document/d/17Hqkqt78AuSnSew9uDt3kHLHJhB8c-zgJPCvtqSD3RY/edit#heading=h.hsspui4dp2vd)
 * [Research plan](https://github.com/18F/clinical-trials/wiki/Research-plan)
