@@ -2,7 +2,7 @@ Welcome! This wiki houses the 18F ClinicalTrials.gov team's research, design, an
 
 ## Background
 
-18F is partnering with the National Library of Medicine (NLM) at the National Institute of Health (NIH) to conduct user research to identify alignment and discrepancies between the new ClinicalTrials.gov website and the needs and expectations of its users and stakeholders, ultimately providing recommendations on how NLM could better serve their multi-faceted user community. As part of this effort, we’re interviewing people who have experience with clinical trials, developing prototypes, and testing our assumptions in usability sessions.
+18F is partnering with the National Library of Medicine (NLM) at the National Institute of Health (NIH) to conduct user research to identify alignment and discrepancies between the new [ClinicalTrials.gov](https://clinicaltrials.gov/ct2/home) website and the needs and expectations of its users and stakeholders, ultimately providing recommendations on how NLM could better serve their multi-faceted user community. As part of this effort, we’re interviewing people who have experience with clinical trials, developing prototypes, and testing our assumptions in usability sessions.
 
 ## Approach
 
