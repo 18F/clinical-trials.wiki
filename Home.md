@@ -4,7 +4,9 @@ Welcome! This wiki houses the 18F ClinicalTrials.gov team's research, design, an
 
 18F is partnering with the National Library of Medicine (NLM) at the National Institute of Health (NIH) to recommend ways that the new [ClinicalTrials.gov](https://clinicaltrials.gov/ct2/home) can better meet user needs. As part of this effort, we’re interviewing people who have experience with clinical trials, developing prototypes, and testing our assumptions in usability sessions. 
 
-Vice President Biden announced [new steps to improve Clinical Trials](https://obamawhitehouse.archives.gov/the-press-office/2016/09/16/fact-sheet-vice-president-biden-announces-new-steps-improve-clinical) and mentioned the impending work of 18F. He said,"Enhancing the usability of the information within this database will make it easier for patients to find trials and information about interventions that may be relevant to their cancers."
+In September 2016, Vice President Biden announced [new steps to improve Clinical Trials](https://obamawhitehouse.archives.gov/the-press-office/2016/09/16/fact-sheet-vice-president-biden-announces-new-steps-improve-clinical) and mentioned the impending work of 18F. He said,"Enhancing the usability of the information within this database will make it easier for patients to find trials and information about interventions that may be relevant to their cancers."
+
+In December 2016, Congress passed the [21st Century Cures Act](https://github.com/18F/clinical-trials/wiki/Summary-of-the-21st-Century-Cures-Act) which includes requirements for the Clinical Trials database.
 
 ## Approach
 
@@ -14,6 +16,5 @@ ClinicalTrials.gov faces a number of challenges due to the very diverse communit
 
 
 ## Key Documents 
-* The [21st Century Cures Act](https://github.com/18F/clinical-trials/wiki/Summary-of-the-21st-Century-Cures-Act) included money for NIH and requirements for ClinicalTrials.gov. 
 * [Directions to NIH/NLM](https://github.com/18F/clinical-trials/wiki/Directions-to-NIH-NLM)
 * [Contact list](https://docs.google.com/document/d/1LquetZTbIDL3AybFmaCRsBzon_XnRk8PRIAZuzKxeR8/edit#)
