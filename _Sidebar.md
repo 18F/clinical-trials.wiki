@@ -1,5 +1,8 @@
 ## [Wiki home](https://github.com/18F/clinical-trials/wiki)
 ### Key Documents
+* [Design Principles](https://github.com/18F/clinical-trials/wiki/Design-principles)
+* [Directions to NIH and NLM](https://github.com/18F/clinical-trials/wiki/Directions-to-NIH-NLM)
+* [Contact List](https://docs.google.com/document/d/1LquetZTbIDL3AybFmaCRsBzon_XnRk8PRIAZuzKxeR8/edit)
 
 ### Phase 1: discovery
 * [Research plan](https://github.com/MelissaBraxton/clinical-trials/wiki/Research-plan)
