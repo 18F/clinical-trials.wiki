@@ -16,5 +16,6 @@ ClinicalTrials.gov faces a number of challenges due to the very diverse communit
 
 
 ## Key Documents 
+* [Design Principles](https://github.com/18F/clinical-trials/wiki/Design-principles)
 * [Directions to NIH/NLM](https://github.com/18F/clinical-trials/wiki/Directions-to-NIH-NLM)
 * [Contact list](https://docs.google.com/document/d/1LquetZTbIDL3AybFmaCRsBzon_XnRk8PRIAZuzKxeR8/edit#)
