@@ -7,4 +7,4 @@
     - [Sprint 2](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-2-%5B3.13.17-to-3.24.17%5D)
     - [Sprint 3](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-3-%5B3.27.17-to-4.7.17%5D)
 
-### Phase 2: continuation of discovery and prototyping 
+### Phase 2: discovery and prototyping
