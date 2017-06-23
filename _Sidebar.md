@@ -8,9 +8,9 @@
 ### Phase 1: discovery
 * [Research plan](https://github.com/MelissaBraxton/clinical-trials/wiki/Research-plan)
 * Research sprints
-    - [Sprint 0](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-0-%5B2.21.17-to-2.24.17%5D)
-    - [Sprint 1](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-1-%5B2.27.17-to-3.10.17%5D)
-    - [Sprint 2](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-2-%5B3.13.17-to-3.24.17%5D)
-    - [Sprint 3](https://github.com/MelissaBraxton/clinical-trials/wiki/Sprint-3-%5B3.27.17-to-4.7.17%5D)
+    - [Sprint 0](https://github.com/18F/clinical-trials/wiki/Sprint-0:-February-21-to-February-24,-2017)
+    - [Sprint 1](https://github.com/18F/clinical-trials/wiki/Sprint-1:-February-27-to-March-10,-2017)
+    - [Sprint 2](https://github.com/18F/clinical-trials/wiki/Sprint-2:-March-13-to-March-24,-2017)
+    - [Sprint 3](https://github.com/18F/clinical-trials/wiki/Sprint-3-March-27-to-April-7,-2017)
 
 ### Phase 2: prototyping
