@@ -1,15 +1,16 @@
-Here is where we will document goals, hypotheses, research protocols, and synthesis of research conducted in Sprint 0.
-
-# Goals
-The goal of sprint 0 is to identify partner’s hopes and fear for the project, get consensus on 18F’s planned approach, and understand key users to talk to. One outcome of this sprint will be an agreed upon project brief. 
+# Introduction 
+Sprint 0 is the official kick-off to the Clinical Trials project. Here is where we will document goals, hypotheses, research protocols, and synthesis of research for this sprint.
 
 # Background
 In preparation for the official start of this project, the team put together this plan to talk to stakeholders about the site and hopes for the project. 
 
+# Goals
+The goal of sprint 0 is to identify everyone's hopes and fears for the project, reach consensus on 18F’s planned approach, and identify users to talk to. One outcome of this sprint will be an agreed upon project brief. 
+
 # Methods
-* 30 minute conversations with individual stakeholders. [Conversation guide] (https://docs.google.com/document/d/19N_MdJrXnr0kd9qBDsZOLl_ai6DAG1ae1tZ-SLpglWA/edit#heading=h.12wkrb8ri65j)
-* 90 minute kickoff meeting. [Agenda](https://docs.google.com/document/d/12-44yqIWXnB7aJe1yOj2ZgSg4ZKWnIFtGVYBMwgLAR0/edit)
-* Remote (phone) interviews, in-person workshop
+* 30 minute [conversations](https://docs.google.com/document/d/19N_MdJrXnr0kd9qBDsZOLl_ai6DAG1ae1tZ-SLpglWA/edit#heading=h.12wkrb8ri65j)with individual stakeholders.
+* 90 minute kickoff meeting. The [Agenda](https://docs.google.com/document/d/12-44yqIWXnB7aJe1yOj2ZgSg4ZKWnIFtGVYBMwgLAR0/edit) has the complete schedule.
+* Phone interviews 
 
 ### Results summary
 During individual stakeholder interviews and the kickoff meeting, we asked our partners to tell us what they would need in order to consider this project a success. At the top of their list is managing user expectations for what the site offers and helping users understand what the site is about, particularly that the site’s purpose is not to help investigators recruit participants and that the NLM does not (and cannot) endorse any of the studies listed. 
