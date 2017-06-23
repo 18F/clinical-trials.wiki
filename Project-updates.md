@@ -1,4 +1,4 @@
-## Week 8: April 17 to April 21
+## Week 8: April 17 to April 21 (this is the end of phase 1)
 * Traveled to NIH to deliver the final presentation.
 
 ## Week 7: April 10 to April 14
