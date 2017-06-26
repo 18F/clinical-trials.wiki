@@ -17,4 +17,4 @@
 * [Phase 2 continuation plan](https://github.com/18F/clinical-trials/wiki/Phase-2:-continuation-plan)
 * Research sprints
     - [Sprint Henrietta Lacks](https://github.com/18F/clinical-trials/wiki/Sprint-Henrietta-Lacks:-June-5-to-June-16,-2017)
-    - [Sprint Thomas Kuhn](https://github.com/18F/clinical-trials/wiki/Sprint-5:-June-12-to-June-23,-2017)
+    - [Sprint Thomas Kuhn](https://github.com/18F/clinical-trials/wiki/Sprint-Thomas-Kuhn-June-12-to-June-23,-2017)
