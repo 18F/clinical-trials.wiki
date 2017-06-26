@@ -149,8 +149,11 @@ Confusion around the two-button search and how it impacts people’s understandi
 
  
 # Prototypes
-Can be found [here] 
+* [Modifications to search results page](https://federalist-proxy.app.cloud.gov/preview/18f/clinical-trials/beta/)
+* [Radio button homepage](https://federalist-proxy.app.cloud.gov/preview/18f/clinical-trials/beta/home-new/)
+* [3 boxes or "final" homepage design](https://federalist-proxy.app.cloud.gov/preview/18f/clinical-trials-prototype/clean/)
+* [Clean search results](https://federalist-proxy.app.cloud.gov/preview/18f/clinical-trials-prototype/clean/search-results/?keyword=&location=)
 
 
 # Test protocol
-Can be found [here]
+Can be found [here](https://docs.google.com/document/d/1B0WUI_9PcmhPviPaLwl0zuxFMn9XAIgOT9CYPFfuf6A/edit).
