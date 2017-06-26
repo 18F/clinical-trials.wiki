@@ -6,7 +6,7 @@
 * [Contact List](https://docs.google.com/document/d/1LquetZTbIDL3AybFmaCRsBzon_XnRk8PRIAZuzKxeR8/edit)
 
 ### Phase 1: discovery
-* [Research plan](https://github.com/MelissaBraxton/clinical-trials/wiki/Research-plan)
+* [Research plan](https://github.com/18F/clinical-trials/wiki/Six-week-discovery-research-plan)
 * Research sprints
     - [Sprint 0](https://github.com/18F/clinical-trials/wiki/Sprint-0:-February-21-to-February-24,-2017)
     - [Sprint 1](https://github.com/18F/clinical-trials/wiki/Sprint-1:-February-27-to-March-10,-2017)
