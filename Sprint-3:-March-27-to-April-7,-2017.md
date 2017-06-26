@@ -1,1 +1,0 @@
-Here is where we will document goals, hypotheses, research protocols, and synthesis of research conducted in Sprint 3.
