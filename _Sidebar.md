@@ -11,6 +11,6 @@
     - [Sprint 0](https://github.com/18F/clinical-trials/wiki/Sprint-0:-February-21-to-February-24,-2017)
     - [Sprint 1](https://github.com/18F/clinical-trials/wiki/Sprint-1:-February-27-to-March-10,-2017)
     - [Sprint 2](https://github.com/18F/clinical-trials/wiki/Sprint-2:-March-13-to-March-24,-2017)
-    - [Sprint 3](https://github.com/18F/clinical-trials/wiki/Sprint-3-March-27-to-April-7,-2017)
+    - [Sprint 3](https://github.com/18F/clinical-trials/wiki/Sprint-3:-March-27-to-April-7,-2017)
 
 ### Phase 2: prototyping
