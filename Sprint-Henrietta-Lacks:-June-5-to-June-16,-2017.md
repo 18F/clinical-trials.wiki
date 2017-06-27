@@ -3,7 +3,8 @@ Sprint Lacks test summary
 In this sprint we set out to answer these overarching questions:
 *Can we help people better map search results to search queries without changing the way search works programmatically?* 
 *Do the changes we’ve made to the homepage answer people’s key questions?* 
-#Hypotheses tested:
+
+## Hypotheses tested:
 
 * Highlighting search terms helps users map search queries to results. **Yes and no--read on!**
 * Showing users which synonymous terms are included in their search helps them understand what they’re seeing. 
