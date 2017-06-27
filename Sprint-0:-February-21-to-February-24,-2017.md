@@ -34,6 +34,3 @@ We discussed our plan for recruiting and interviewing participants. The group de
 During discussions, our partners mentioned they would like user feedback on a new draft legal disclaimer for the site. The 18F team has agreed to test users’ reactions to the draft disclaimer as part of this project. 
 
 The 18F team also met the software developers working on the current beta site and 18F will work with this group to get site analytics. 
-
-## Prototypes (if any)
-N/A
