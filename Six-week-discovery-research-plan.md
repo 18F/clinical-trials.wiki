@@ -1,5 +1,4 @@
-This page lays out our high-level plan for our 6-week discovery sprint 
-
+Welcome to our high-level plan for our 6-week discovery project with ClinicalTrials.gov. 
 # Background 
 
 The National Library of Medicine (NLM) within the National Institute of Health (NIH) NLM built ClinicalTrials.gov, a site that provides patients, their family members, healthcare professionals, researchers, and the public access to information on publicly and privately supported clinical studies on a wide range of diseases and conditions. ClinicalTrials.gov faces a number of challenges due to a very diverse community with varying needs and perspectives and the set of legal, regulatory, and scientific constraints within which it operates. Additionally, there is a mismatch between user expectations and possible services within these constraints.
