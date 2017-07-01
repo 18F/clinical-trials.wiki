@@ -1,4 +1,4 @@
-## Research goal
+## Overarching research goal
 * Identify language that works or doesn't work for people on the current ClinicalTrials.gov website.
 
 ## Goals and questions
