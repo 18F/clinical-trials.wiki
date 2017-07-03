@@ -17,9 +17,10 @@ Changes in this testing round include:
 3. Two search button approach. One button is "find a study to participate in" and the other is "all studies." 
 
 ## Metrics
-Whether participants understand what ClinicalTrials.gov is
-Whether participants understand what they can do on ClinicalTrials.gov 
-Whether participants find the disclaimer and understand it
+* Whether participants understand what ClinicalTrials.gov is
+* Whether participants understand what they can do on ClinicalTrials.gov 
+* Whether participants find the disclaimer and understand it
+* Whether participants know what they'll find when they click "Learn about studies" 
 
 ## Methods
 * 30 minute interviews
