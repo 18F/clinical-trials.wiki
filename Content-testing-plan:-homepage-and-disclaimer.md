@@ -10,3 +10,24 @@ Evaluate **Learn about studies** page | Do people find this page important? Can 
 
 ## Background
 The beta site became the new ClinicalTrials.gov on June 19, 2017. We want to evaluate the changes we made and see if they help people better understand the site. This research plan is focused specifically on the content of the homepage, disclaimer, and learn about studies page.
+
+Changes in this testing round include: 
+1. Hero text : "ClinicalTrials.gov is a registry and results database of publicly and privately supported clinical studies of human participants conducted around the world."
+2. Disclaimer text both at the top of the homepage and on the disclaimer page. 
+3. Two search button approach. One button is "find a study to participate in" and the other is "all studies." 
+
+## Metrics
+Whether participants understand what ClinicalTrials.gov is
+Whether participants understand what they can do on ClinicalTrials.gov 
+Whether participants find the disclaimer and understand it
+
+## Methods
+* 30 minute interviews
+* Notes and recordings
+* Remote 
+
+## Script 
+Script is available here.
+
+## Test assets 
+[ClinicalTrials.gov current homepage](https://clinicaltrials.gov/)
