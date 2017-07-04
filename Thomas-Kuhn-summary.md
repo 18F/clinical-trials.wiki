@@ -39,4 +39,13 @@ Participants understand that ClinicalTrials.gov is a search tool for clinical st
 * Remove the confusing terms from the hero content and test with users 
 * Add information to the homepage that suggests what else you can find on ClinicalTrials.gov
 
-## Do people understand what the site is about and what they can do here? 
+## Do people understand what it means for a study to be listed on ClinicalTrials.gov?
+When people read the disclaimer, they understand what it means for a study to be listed on ClinicalTrials.gov. Unfortunately, only one out of four participants noticed the homepage disclaimer on their own and no one was inclined to “read more.” That said, all of the participants recognized the importance of this content and suggested that it be more prominent throughout the site. 
+
+## Quotes
+> There are hypotheses that are being tested that don’t necessarily have some NIH stamp of approval on them, and it is really up to you to talk over the trial with someone that you trust. As opposed to assuming because it’s on here that it is reputable.
+
+> It tells me that the NIH who I know maintains this database isn't providing resources here with any bias. NIH does not endorse any of these studies. 
+That because we have something written here doesn't mean we endorse it.
+
+> My first gut instinct is to feel suspicious. If I sit with it a little longer I know that about the industry. I go “oh well”, that’s what it means. I mean driving a car could result in your death, that’s your choice.
