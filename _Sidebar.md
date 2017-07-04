@@ -6,7 +6,7 @@
 * [Contact List](https://docs.google.com/document/d/1LquetZTbIDL3AybFmaCRsBzon_XnRk8PRIAZuzKxeR8/edit)
 
 ### Phase 1: discovery
-* [Six-week discovery research plan](https://github.com/18F/clinical-trials/wiki/Six-week-discovery-research-plan)
+* [Six-week research plan](https://github.com/18F/clinical-trials/wiki/Six-week-discovery-research-plan)
     - [Sprint 0](https://github.com/18F/clinical-trials/wiki/Sprint-0:-February-21-to-February-24,-2017)
     - [Sprint 1](https://github.com/18F/clinical-trials/wiki/Sprint-1:-February-27-to-March-10,-2017)
     - [Sprint 2](https://github.com/18F/clinical-trials/wiki/Sprint-2:-March-13-to-March-24,-2017)
