@@ -17,10 +17,10 @@ Four people: one patient unfamiliar with ClinicalTrials.gov, one coordinator at 
 * Remote with screen sharing
 
 ### Materials
-Research plan 
-Script
-ClinicalTrials.gov
-New homepage concept
+* Research plan 
+* Script
+* ClinicalTrials.gov
+* New library homepage concept
 
 ## Do people understand what the site is about and what they can do here? 
 Participants understand that ClinicalTrials.gov is a search tool for clinical studies. Besides search, the scope of ClinicalTrials.gov is unclear and people have unanswered questions. Participants are not always aware of everything you can do and find on ClinicalTrials.gov. 
