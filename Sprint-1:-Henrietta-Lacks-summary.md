@@ -1,4 +1,4 @@
-Sprint Lacks test summary
+June 5 to June 16, 2017: Sprint Lacks test summary
  
 In this sprint we set out to answer these overarching questions:
 *Can we help people better map search results to search queries without changing the way search works programmatically?* 
