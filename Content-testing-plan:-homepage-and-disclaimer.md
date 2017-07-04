@@ -34,5 +34,5 @@ Changes in this testing round include:
 Script is available here.
 
 ## Test assets 
-[ClinicalTrials.gov current homepage](https://clinicaltrials.gov/)
-[New library homepage concept for ClinicalTrials.gov ](https://gsa.invisionapp.com/share/5KCD8822T#/screens/241276275_CTrepositionv1)
+* [ClinicalTrials.gov current homepage](https://clinicaltrials.gov/)
+* [New library homepage concept for ClinicalTrials.gov ](https://gsa.invisionapp.com/share/5KCD8822T#/screens/241276275_CTrepositionv1)
