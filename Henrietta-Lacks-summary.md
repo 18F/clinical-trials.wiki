@@ -1,33 +1,34 @@
-June 5 to June 16, 2017: Sprint Lacks test summary
+Our Henrietta Lacks sprint went from June 5 to June 16, 2017.  
  
 In this sprint we set out to answer these overarching questions:
-*Can we help people better map search results to search queries without changing the way search works programmatically?* 
-*Do the changes we’ve made to the homepage answer people’s key questions?* 
+* Can we help people better map search results to search queries without changing the way search works programmatically? 
+* Do the changes we’ve made to the homepage answer people’s key questions?
 
 ## Hypotheses tested:
 
-* Highlighting search terms helps users map search queries to results. **Yes and no--read on!**
+* Highlighting search terms helps users map search queries to results. **Yes and no**
 * Showing users which synonymous terms are included in their search helps them understand what they’re seeing. 
-**Yes (with a small modification)**
+**Yes, with a small modification**
 * The ability to search for trials within X miles of a location will help users find results that are relevant to them. 
 **Yes!**
 * The changes we’ve made to the homepage help users understand what the site is for and what they can do here. 
-**Not there yet**
-* The changes we’ve made to the homepage help users understand what it means for a study to be here (not endorsed). 
-**We still have a ways to go here**
+**No**
+* The changes we’ve made to the homepage help users understand what it means for a study to be here. 
+**No, we still have work to do**
 * Whether a stacked or tabular view makes it easier to interpret search results. 
 **In general, the stacked view performed better, but there are areas for improvement.**
 * Providing hints to users on how to modify their search terms by suggesting similar searches helps users get what they need. 
-**Few noticed this and those who did were confused**
+**Few participants noticed this and those who did were confused**
 
 
 # Participants
 
-Five experienced users (4 patient/patient advocates; 1 librarian/educator)
+Five experienced users: four patients or patient advocates and one librarian
 
 # Methods
 
-45 minutes interviews and observation of users’ interacting with the current site and prototypes via remote screen sharing. 
+* 45 minutes remote interviews. 
+* We observed users interacting with the current site and prototypes via screen sharing. 
 
 # Results 
 
@@ -36,11 +37,14 @@ Five experienced users (4 patient/patient advocates; 1 librarian/educator)
 
 We began by testing the existing homepage, and then we had folks look at several new designs that combined different approaches to answering their key questions. 
  
-## Intro text (content)
+## Content in hero text
 
- We have more work to do in devising intro text that communicates what ClinicalTrials.gov is. People's reaction to the new intro text on the homepage was mixed. Some users liked the new text and felt that it was adequate, while another commented that it did not match their understanding of what the site is for. 
+We have more work to do in writing introductory text that communicates what ClinicalTrials.gov is. People's reaction to the new intro text on the homepage was mixed. Some users liked the new text and felt that it was adequate, while another commented that it did not match their understanding of what the site is for. 
 
-Several users pointed out specific aspects of the content that were problematic: the word "supported" could be interpreted as all studies on the site are endorsed by the government; calling it both a registry and results database may confuse patients. 
+## Confusing terms
+* supported could be interpreted as all studies on the site are endorsed by the government 
+* registry 
+* results database
 
 Quotes:
 
@@ -52,19 +56,21 @@ results database. Saying a lot in one sentence. I don’t feel strongly about th
 * _“when it says ‘publicly and privately supported clinical research’ I don’t think patients necessarily know what ‘supported’ means.”_
 
  
-## Intro text (design)
+## Design of hero text
 
- Some users felt that the text itself could be less prominent as it competed for their attention. One user commented that the blue color felt "institutional" and invoked trust.
+Some users felt that the text itself could be less prominent as it competed for their attention. One user commented that the blue color felt "institutional" and invoked trust.
  
 ## Other homepage elements
 
-The two people who commented on the intro text listing the number of studies included in the database had differing opinions on the text: one liked it and the other felt that it was irrelevant to what they came to the site to do.  
-Only two of the five users commented on the pie chart on the home page, describing it as distracting and not asked for.  
+* The two people who commented on the intro text listing the number of studies included in the database had differing opinions on the text: one liked it and the other felt that it was irrelevant to what they came to the site to do.  
+
+* Only two of the five users commented on the pie chart on the home page, describing it as distracting and not asked for.  
  
 ## Disclaimer text
 
-We are not there yet with communicating that not all studies are government approved. Three of five users looking at the current site believed that the studies listed there are regulated or approved by the government in some way. Several users' answered that they believed trials are government approved while looking at the current homepage, but this understanding changed when they viewed the final prototype; a few appeared to have the realization that trials listed are not all government approved for the first time while looking at this prototype. One of these users whose understanding changed commented that the disclaimer text on the final design was "scary." 
-One user did  correctly described that the studies are not all government approved and attributed this understanding to her interpretation of the banner text at the top of the current homepage, but others did not appear to notice or absorb the banner content.
+* We are not there yet with communicating that not all studies are government approved. Three of five users looking at the current site believed that the studies listed there are regulated or approved by the government in some way. 
+* Several users answered that they believe trials are government approved while looking at the current homepage, but this understanding changed when they viewed the final prototype. A few appeared to have the realization that trials listed are not all government approved for the first time while looking at this prototype. One of these users whose understanding changed commented that the disclaimer text on the final design was "scary." 
+* One user did  correctly described that the studies are not all government approved and attributed this understanding to her interpretation of the banner text at the top of the current homepage, but others did not appear to notice or absorb the banner content.
 
 Quotes: 
 
