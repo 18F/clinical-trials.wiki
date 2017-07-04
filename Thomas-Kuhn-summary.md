@@ -1,1 +1,42 @@
-June 12 to June 23, 2017
+Our Thomas Kuhn research sprint was from June 12 to June 23, 2017. During these two weeks, we focused on content testing.   
+
+In part one of our interviews, we tested the current homepage and the disclaimer.
+### Hypotheses tested
+* Do people understand what the site is about and what they can do here? Yes and no.  
+* Do people understand what it means for a study to be listed on ClinicalTrials.gov? Yes, when they read the disclaimer.  
+* Do people want the information on the Learn about Studies page? Yes and no. We need to do more testing.
+
+### Participants
+Four people: one patient unfamiliar with ClinicalTrials.gov, one coordinator at the National Library of Medicine, one medical ethicist, and one communications manager at a research organization.  
+
+### Methods
+* 30 minute interviews 
+* Notes and recordings
+* Remote with screen sharing
+
+## Do people understand what the site is about and what they can do here? 
+Participants understand that ClinicalTrials.gov is a search tool for clinical studies. Besides search, the scope of ClinicalTrials.gov is unclear and people have unanswered questions. Participants are not always aware of everything you can do and find on ClinicalTrials.gov. 
+
+## Quotes 
+* Size wise it’s a search tool 
+* the google of clinical trials
+* A listing of clinical studies
+ 
+### Confusing or troubling terms 
+ 
+* Not sure they would know what a registry is. People tend to think of gift registry.
+* I tend to prefer it saying “human subjects” but I know patients don't like this. 
+* I don’t know registry and results. You could say clinicaltials.gov is the world’s largest database of private and publicly funded studies.
+* I don’t think the public always understands what a sponsor or investigator is.
+* Many people don’t know what clinical trials are. They think they are for the super sick or they are dying. 
+ 
+### Unanswered questions
+* I wonder if I were to go to this website, is this something if i was a researcher could I use, or if I were a patient could I use it? 
+* There are lots of organizations that actually try to educate people about clinical trials. Is there any point to listing them somewhere? Saying if you want to learn more about clinical trials go here.  
+* Being aware who is involved in [conducting] this study, I don’t know if it's a role for this resource, or a role for a librarian like me, maybe it's a role under family and patients? I'm not sure.
+
+## Potential solutions
+* Remove the confusing terms from the hero content and test with users 
+* Add information to the homepage that suggests what else you can find on ClinicalTrials.gov
+
+## Do people understand what the site is about and what they can do here? 
