@@ -122,4 +122,4 @@ Yes, participants were quick to understand that we're trying to convey that Clin
 > "Talk with a trusted advisor" makes it feel like you’re going to give me someone to talk to.  If you don't have that ability or capacity to send people to call in center or send them to NCI, I would say, "What to ask your doctor."
 
 # Conclusions
-The library homepage concept is quite different from the current ClinicalTrials.gov. However, we can incorporate what we learned about the content that works and how to frame the website in our new designs. 
+We're getting closer to answering key questions on the homepage and helping users understand what it means for studies to be on ClinicalTrials.gov. The new library homepage concept is quite different from the current ClinicalTrials.gov. However, we can incorporate what we learned about the content that works and how to frame the website in our new designs. 
