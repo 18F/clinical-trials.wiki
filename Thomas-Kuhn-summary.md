@@ -1,10 +1,12 @@
 Our Thomas Kuhn research sprint was from June 12 to June 23, 2017. During these two weeks, we focused on content testing.   
 
-In part one of our interviews, we tested the current homepage and the disclaimer.
+In part one of our interviews, we tested the current homepage and the disclaimer. In part two of our interviews, we showed participants a new concept for the homepage and asked them how their understanding of ClinicalTrials.gov had changed.
+
 ### Hypotheses tested
 * Do people understand what the site is about and what they can do here? Yes and no.  
 * Do people understand what it means for a study to be listed on ClinicalTrials.gov? Yes, when they read the disclaimer.  
 * Do people want the information on the Learn about Studies page? Yes and no. We need to do more testing.
+* Does a new "library" homepage concept better help users understand the scope of ClinicalTrials.gov? Yes.
 
 ### Participants
 Four people: one patient unfamiliar with ClinicalTrials.gov, one coordinator at the National Library of Medicine, one medical ethicist, and one communications manager at a research organization.  
@@ -13,6 +15,12 @@ Four people: one patient unfamiliar with ClinicalTrials.gov, one coordinator at 
 * 30 minute interviews 
 * Notes and recordings
 * Remote with screen sharing
+
+### Materials
+Research plan 
+Script
+ClinicalTrials.gov
+New homepage concept
 
 ## Do people understand what the site is about and what they can do here? 
 Participants understand that ClinicalTrials.gov is a search tool for clinical studies. Besides search, the scope of ClinicalTrials.gov is unclear and people have unanswered questions. Participants are not always aware of everything you can do and find on ClinicalTrials.gov. 
