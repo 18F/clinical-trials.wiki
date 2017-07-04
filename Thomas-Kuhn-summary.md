@@ -57,3 +57,8 @@ When people read the disclaimer, they understand what it means for a study to be
 That because we have something written here doesn't mean we endorse it.
 
 > My first gut instinct is to feel suspicious. If I sit with it a little longer I know that about the industry. I go “oh well”, that’s what it means. I mean driving a car could result in your death, that’s your choice.
+
+## Potential solution 
+Add a clear, short, and informative disclaimer in the body of the homepage and across the site.
+
+## 
