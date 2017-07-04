@@ -7,7 +7,6 @@
 
 ### Phase 1: discovery
 * [Six-week discovery research plan](https://github.com/18F/clinical-trials/wiki/Six-week-discovery-research-plan)
-* Research sprints
     - [Sprint 0](https://github.com/18F/clinical-trials/wiki/Sprint-0:-February-21-to-February-24,-2017)
     - [Sprint 1](https://github.com/18F/clinical-trials/wiki/Sprint-1:-February-27-to-March-10,-2017)
     - [Sprint 2](https://github.com/18F/clinical-trials/wiki/Sprint-2:-March-13-to-March-24,-2017)
@@ -15,6 +14,5 @@
 
 ### Phase 2: prototyping 
 * [Ten-week continuation plan](https://github.com/18F/clinical-trials/wiki/Ten-week-continuation-plan)
-* Research sprints
     - [Henrietta Lacks research summary](https://github.com/18F/clinical-trials/wiki/Henrietta-Lacks-research-summary:-June-5-to-June-16,-2017)
     - [Sprint Thomas Kuhn](https://github.com/18F/clinical-trials/wiki/Sprint-Thomas-Kuhn-June-12-to-June-23,-2017)
