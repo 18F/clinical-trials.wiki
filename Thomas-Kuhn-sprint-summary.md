@@ -5,7 +5,7 @@ In part one of our interviews, we tested the current homepage and the disclaimer
 ### Hypotheses tested
 * Do people understand what the site is about and what they can do here? Yes and no.  
 * Do people understand what it means for a study to be listed on ClinicalTrials.gov? Yes, when they read the disclaimer.  
-* Do people want the information on the Learn about Studies page? Yes and no. We need to do more testing.
+* Can people find what they are looking for on the Learn about Studies page? Yes and no. We need to do more testing.
 * Does a new "library" homepage concept better help users understand the scope of ClinicalTrials.gov? Yes.
 
 ### Participants
@@ -61,4 +61,65 @@ That because we have something written here doesn't mean we endorse it.
 ## Potential solution 
 Add a clear, short, and informative disclaimer in the body of the homepage and across the site.
 
-## 
+## Can people find what they are looking for on the Learn about Studies page? 
+When directed to it, participants found the **Learn about studies** itself easy to navigate. However, there were mixed reactions to the actual content. 
+
+## Quotes
+
+## Navigation
+> I went right to the table of contents so I could click on whatever interests me.
+
+> The way it's organized is good. 
+
+## Usefulness of information
+> I would imagine that by the time they are here, they are predisposed to being accepting to research. How people are protected? I imagine they are not going to be looking at that. 
+
+> It's great foundational info but I don't think the patient would read this. They want to find a study and how to get involved.
+
+The one patient participant commented on the importance of several sections on this page. They even suggested that some parts be moved up. Lastly, they also had additional questions that were not answered.
+ 
+> It’s good to know that providing consent is not a contract. That might be something to put in the disclaimer.
+
+> It’s good to remember that this is an option that you can opt out of. Am i choosing this (clinical trials) instead of treatment?
+
+> Oh so you give them questions to ask? I like that. I would put it at the top. Yeah, I like that idea, so you won’t forget. 
+
+> What happens to my data? If you have to sign all these things, will I ever find the results to this? What happens next? 
+
+## Potential solutions
+* Talk to more patients and novice users about the relevance of this content. 
+* For widely important topics, test different ways of making them easier to find and read.
+
+# Part two: testing a new homepage concept 
+
+## Does a new "library" homepage concept better help users understand what ClinicalTrials.gov is?
+Yes, participants were quick to understand that we're trying to convey that ClinicalTrials.gov is a resource. Participants also noticed the disclaimer and the other content available on ClinicalTrials.gov. 
+
+## Quotes 
+
+### ClinicalTrials.gov is a resource
+> More accessible this is a resource.
+
+> It's tricky to say NLM rather than NIH. It feels more neutral rather than a gov agency. It’s a library for the public. That automatically makes it feel better!
+
+> It’s really clean and simple. It’s a lot simpler than what we were just looking at. It has the NIH logo and says US library of medicine.Everything else is great. It says library. It says database
+
+### People noticed the disclaimer
+> Oh this is really helpful, this disclaimer it's actually nice to see the woman looking at the screen, it’s for everyday people, for you. 
+
+> You have your disclaimer here.
+
+> I like where the risk information is.
+
+### It's more patient-centric
+> My idea is that this is making things patient centric, I think that’s your intention. Help find things with more ease. Somehow making the patient better off rather than just selling you studies.
+
+> This is really great. Very user focused. What I need to know about this is down here. 
+
+## Confusing or troubling terms
+> It’s interesting, "studies recruiting participants," I don’t know if it supports patients because of that language. It almost feels like it's advocating patients to do this. 
+
+> "Talk with a trusted advisor" makes it feel like you’re going to give me someone to talk to.  If you don't have that ability or capacity to send people to call in center or send them to NCI, I would say, "What to ask your doctor."
+
+# Conclusions
+The library homepage concept is quite different from the current ClinicalTrials.gov. However, we can incorporate what we learned about the content that works and how to frame the website in our new designs. 
