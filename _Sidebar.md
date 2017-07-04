@@ -14,5 +14,5 @@
 
 ### Phase 2: prototyping 
 * [Ten-week continuation plan](https://github.com/18F/clinical-trials/wiki/Ten-week-continuation-plan)
-    - [Henrietta Lacks summary](https://github.com/18F/clinical-trials/wiki/Henrietta-Lacks-summary:-June-5-to-June-16,-2017)
+    - [Sprint 1: Henrietta Lacks summary](https://github.com/18F/clinical-trials/wiki/Sprint-1:-Henrietta-Lacks-summary)
     - [Thomas Kuhn summary](https://github.com/18F/clinical-trials/wiki/Sprint-Thomas-Kuhn-June-12-to-June-23,-2017)
