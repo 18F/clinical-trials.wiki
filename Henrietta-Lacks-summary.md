@@ -1,6 +1,6 @@
-Our Henrietta Lacks sprint went from June 5 to June 16, 2017.  
+Our Henrietta Lacks research sprint went from June 5 to June 16, 2017.  
  
-In this sprint we set out to answer these overarching questions:
+In this sprint, we set out to answer these overarching questions:
 * Can we help people better map search results to search queries without changing the way search works programmatically? 
 * Do the changes we’ve made to the homepage answer people’s key questions?
 
