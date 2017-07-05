@@ -102,7 +102,7 @@ Yes, participants were quick to understand that we're trying to convey that Clin
 
 > It's tricky to say NLM rather than NIH. It feels more neutral rather than a gov agency. It’s a library for the public. That automatically makes it feel better!
 
-> It’s really clean and simple. It’s a lot simpler than what we were just looking at. It has the NIH logo and says US library of medicine.Everything else is great. It says library. It says database
+> It’s really clean and simple. It’s a lot simpler than what we were just looking at. It has the NIH logo and says US library of medicine.Everything else is great. It says library. It says database.
 
 ### People noticed the disclaimer
 > Oh this is really helpful, this disclaimer it's actually nice to see the woman looking at the screen, it’s for everyday people, for you. 
