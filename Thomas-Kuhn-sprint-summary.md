@@ -59,7 +59,7 @@ That because we have something written here doesn't mean we endorse it.
 > My first gut instinct is to feel suspicious. If I sit with it a little longer I know that about the industry. I go “oh well”, that’s what it means. I mean driving a car could result in your death, that’s your choice.
 
 ## Potential solution 
-Add a clear, short, and informative disclaimer in the body of the homepage and across the site.
+Add a clear, short, and informative disclaimer in the body of the homepage and throughout the site.
 
 ## Can people find what they are looking for on the Learn about Studies page? 
 When directed to it, participants found the **Learn about studies** itself easy to navigate. However, there were mixed reactions to the actual content. 
