@@ -1,3 +1,53 @@
+## Week 13: June 26 to June 20
+
+
+## Week 12: June 19 to June 23
+* Conducted usability testing with five participants to show them the current site and different versions of our prototypes.
+* Recruited more participants for next week. 
+* Designed mockups to test hypotheses for answering user's key questions on the homepage.
+* Summarized learnings from this week's user interviews. 
+* Met with the ClinicalTrials.gov development team to discuss low risk and high feasibility changes to the site and shared initial findings. 
+* Designed UI changes to make to the current site based on user feedback.
+* Finished work on the Cancer Moonshot.
+* Reviewed quantitative data for ClinicalTrials.gov to develop content priorities and interview protocols
+* Wrote content interviews plan and scripts
+* Met to discuss Kanban approach
+* Drafted the sprint 2 research plan
+
+## Week 11: June 12 to June 16
+* Recruited participants for this sprint and the next one. 
+* Met with Transcelerate about potential avenues of collaboration. 
+* Met with the ClinicalTrials.gov development team to settle on a plan for working together and to approve what we have planned for next week's test sessions.
+* Put together a test protocol, including hypotheses we wanted to test on the beta site search page: related terms, highlighted search terms, new label, sort dropdown filter.
+* Reviewed a new dropdown sorting feature prototype to use during testing sessions.
+* Met with team at USAgov to talk about search.
+* Created a version of search that uses the web design standards: https://federalist-proxy.app.cloud.gov/preview/18f/clinical-trials-prototype/clean/search-results/ to be used during testing. 
+* Started planning a treejack test to evaluate the current site's information architecture and test possible new approaches. (See https://www.optimalworkshop.com/treejack for more information.)
+* Continued working on the cancer moonshot poster.
+* Continued working on defining metrics -- both qualitative and quantitative -- for ClinicalTrials.gov
+
+## Week 10: June 5 to June 9
+* Reached out to patient advocates to schedule time to talk about recruiting.
+* Sketched out approaches to incorporate location in search.
+* Set up a prototype of the current beta site on github that we can work off of to experiment with alternative approaches.
+* Reached out to Transcelerate offering to talk about how to improve the CT site.
+* Put together a content inventory to understand what static pages are on the site. 
+* Started a list of questions that we'll look to metrics to answer.
+* Brainstormed what questions we might ask using ForeSee.
+* Met with folks at 18F to talk about the Digital Analytics Program.
+* Met with the NCBI folks about setting up Google Analytics.
+* Met with ClinicalTrials.gov engineers to discuss search.
+* Talked with folks from EITI, FEC, and USASpending about their implementation of the 18F glossary.
+* Met to discuss strategy for the video tutorials on ClinicalTrials.
+
+## Week 9: May 29 to June 2 (kick off to phase 2)
+* The team is back together and ready to continue work on improving ClinicalTrials.gov!
+* We had a call with the ClinicalTrials.gov team to discuss priorities for the next engagement. While our primary focus will be on continuing to improve the site for patient users, we'll also be thinking about information architecture, managing the glossaries, and how we might display FDAA posts and change history. 
+* Met with the ClinicalTrials.gov engineers to review the work we did during the first phase of this engagement. * We * Learned from them that Fridays are "Hawaiian shirt day" at the office, although no one could quite recall how that started.
+* Reached out to the folks we interviewed during the last round who offered to put us in touch with users who could participate in usability testing. 
+* Worked on wireframes that incorporate some approaches we'd like to test with users during the next round of research.
+* Welcomed two new members to the team. 
+
 ## Week 8: April 17 to April 21 (end of phase 1)
 * Traveled to NIH to deliver the final presentation.
 
