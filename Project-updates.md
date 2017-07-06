@@ -1,4 +1,4 @@
-## Week 13: June 26 to June 20
+## Week 13: June 26 to June 30
 * Finished synthesizing results of last week's interviews
 * Wrote up findings from last week's interviews. 
 * Drafted the next sprint's research protocol
