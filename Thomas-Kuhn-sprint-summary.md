@@ -17,10 +17,10 @@ Four people: one patient unfamiliar with ClinicalTrials.gov, one coordinator at 
 * Remote with screen sharing
 
 ### Materials
-* [Content testing plan](ttps://github.com/18F/clinical-trials/wiki/Content-testing-plan:-homepage-and-disclaimer)
+* [Content testing plan](https://github.com/18F/clinical-trials/wiki/Content-testing-plan:-homepage-and-disclaimer)
 * [Script](https://github.com/18F/clinical-trials/wiki/Content-testing-script-for-homepage-and-disclaimer)
 * [Current ClinicalTrials.gov](https://clinicaltrials.gov/)
-* [https://gsa.invisionapp.com/share/5KCD8822T#/screens/241276275_CTrepositionv1](New library homepage concept)
+* [New homepage library concept](https://gsa.invisionapp.com/share/5KCD8822T#/screens/241276275_CTrepositionv1)
 
 ## Do people understand what the site is about and what they can do here? 
 Participants understand that ClinicalTrials.gov is a search tool for clinical studies. Besides search, the scope of ClinicalTrials.gov is unclear and people have unanswered questions. Participants are not always aware of everything you can do and find on ClinicalTrials.gov. 
