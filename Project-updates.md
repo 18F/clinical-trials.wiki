@@ -1,5 +1,11 @@
 ## Week 13: June 26 to June 20
-
+* Finished synthesizing results of last week's interviews
+* Wrote up findings from last week's interviews. 
+* Drafted the next sprint's research protocol
+* Facilitated and participated in content testing sessions.
+* Continued experimenting with UI improvements and content revisions for the prototype.
+* Created concepts and mockups for search results and study record detail “sponsored by” approach. 
+* Built tooltip that could be used for the "new" label. 
 
 ## Week 12: June 19 to June 23
 * Conducted usability testing with five participants to show them the current site and different versions of our prototypes.
