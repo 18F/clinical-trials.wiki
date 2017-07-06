@@ -17,8 +17,8 @@ Four people: one patient unfamiliar with ClinicalTrials.gov, one coordinator at 
 * Remote with screen sharing
 
 ### Materials
-* [https://github.com/18F/clinical-trials/wiki/Content-testing-plan:-homepage-and-disclaimer](Content testing plan) 
-* Script
+* [Content testing plan](ttps://github.com/18F/clinical-trials/wiki/Content-testing-plan:-homepage-and-disclaimer)
+* [Script](https://github.com/18F/clinical-trials/wiki/Content-testing-script-for-homepage-and-disclaimer)
 * [Current ClinicalTrials.gov](https://clinicaltrials.gov/)
 * [https://gsa.invisionapp.com/share/5KCD8822T#/screens/241276275_CTrepositionv1](New library homepage concept)
 
