@@ -5,6 +5,7 @@
 * [Directions to NIH and NLM](https://github.com/18F/clinical-trials/wiki/Directions-to-NIH-NLM)
 * [Contact List](https://docs.google.com/document/d/1LquetZTbIDL3AybFmaCRsBzon_XnRk8PRIAZuzKxeR8/edit)
 
+Research
 ### Phase 1: discovery
 * [Six-week research plan](https://github.com/18F/clinical-trials/wiki/Six-week-research-plan)
     - [Sprint 0](https://github.com/18F/clinical-trials/wiki/Sprint-0:-February-21-to-February-24,-2017)
