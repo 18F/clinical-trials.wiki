@@ -1,3 +1,19 @@
+## Week 17: July 24 to July 28 (end of ten-week continuation)
+Coming soon
+
+## Week 16: July 17 to July 21
+Coming soon
+
+## Week 15: July 9 to July 14
+Coming soon
+
+## Week 14: July 3 to July 7
+* Determined that there will likely be enough money in the budget to continue to provide front-end support to the dev team while they implement the recommendations that will come out of this second phase of work. We're still figuring out exactly what that will look like.
+* Due to the short week and cancellation of a few scheduled interviews, we weren't able to talk to as many users as we had planned. We'll write up our findings once we've had a chance to reschedule the missed interviews next week.
+* Designed new concepts to test for the search results page and study record detail pages
+* Iterated on the home page design based on user feedback
+* Researcher third-party mapping services. 
+
 ## Week 13: June 26 to June 30
 * Finished synthesizing results of last week's interviews
 * Wrote up findings from last week's interviews. 
