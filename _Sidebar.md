@@ -18,4 +18,5 @@
     - [Henrietta Lacks research summary](https://github.com/18F/clinical-trials/wiki/Henrietta-Lacks-research-summary)
        * [Homepage and disclaimer content testing summary](https://github.com/18F/clinical-trials/wiki/Homepage-and-disclaimer-content-testing-summary)
     - [Thomas Kuhn research summary](https://github.com/18F/clinical-trials/wiki/Thomas-Kuhn-research-summary) 
+    - [Ambroise Paré research summary](https://github.com/18F/clinical-trials/wiki/Ambroise-Par%C3%A9-research-summary)
    
