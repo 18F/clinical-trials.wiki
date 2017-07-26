@@ -17,4 +17,5 @@
 * [Ten-week continuation plan](https://github.com/18F/clinical-trials/wiki/Ten-week-continuation-plan)
     - [Henrietta Lacks research summary](https://github.com/18F/clinical-trials/wiki/Henrietta-Lacks-research-summary)
        * [Homepage and disclaimer content testing summary](https://github.com/18F/clinical-trials/wiki/Homepage-and-disclaimer-content-testing-summary)
+    - [Thomas Kuhn research summary](https://github.com/18F/clinical-trials/wiki/Thomas-Kuhn-research-summary) 
    
