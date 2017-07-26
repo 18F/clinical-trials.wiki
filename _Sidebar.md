@@ -19,5 +19,6 @@
        * [Homepage and disclaimer content testing summary](https://github.com/18F/clinical-trials/wiki/Homepage-and-disclaimer-content-testing-summary)
     - [Thomas Kuhn research sprint summary](https://github.com/18F/clinical-trials/wiki/Thomas-Kuhn-research-summary)
     - [Ambroise Paré research sprint summary](https://github.com/18F/clinical-trials/wiki/Ambroise-Par%C3%A9-research-summary)
+       * [Information architecture research summary](https://github.com/18F/clinical-trials/wiki/Information-architecture-research-summary)
 
    
