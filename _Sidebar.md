@@ -18,6 +18,6 @@
     - [Henrietta Lacks research sprint summary](https://github.com/18F/clinical-trials/wiki/Henrietta-Lacks-research-summary)
        * [Homepage and disclaimer content testing summary](https://github.com/18F/clinical-trials/wiki/Homepage-and-disclaimer-content-testing-summary)
     - [Thomas Kuhn research sprint summary](https://github.com/18F/clinical-trials/wiki/Thomas-Kuhn-research-summary)
-       * [Treejack research plan](https://github.com/18F/clinical-trials/wiki/Treejack-study-plan) 
     - [Ambroise Paré research sprint summary](https://github.com/18F/clinical-trials/wiki/Ambroise-Par%C3%A9-research-summary)
+
    
