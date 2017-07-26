@@ -20,6 +20,6 @@
     - [Thomas Kuhn research sprint summary](https://github.com/18F/clinical-trials/wiki/Thomas-Kuhn-research-summary)
        * [Study record detail page content testing summary](https://github.com/18F/clinical-trials/wiki/Study-record-detail-page-content-testing-summary)
     - [Ambroise Paré research sprint summary](https://github.com/18F/clinical-trials/wiki/Ambroise-Par%C3%A9-research-summary)
-       * [Information architecture research summary](https://github.com/18F/clinical-trials/wiki/Information-architecture-research-summary)
+       * [Information architecture content testing summary](https://github.com/18F/clinical-trials/wiki/Information-architecture-content-testing-summary)
 
    
