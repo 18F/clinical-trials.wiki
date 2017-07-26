@@ -2,17 +2,29 @@
 Coming soon
 
 ## Week 16: July 17 to July 21
-Coming soon
+* Wrapped up our final week of user interviews. We talked to 20 people over 24 sessions during this phase of work. 
+* Worked to address the feedback provided at the beginning of the week. 
+* Continued researcher on geocoding services and their pricing.
+* Provided an estimate for continuing to support the CT.gov team as well as some information about how the funding source affects what we can do.
+* We aim to send the final report containing our recommendations on or around August 4th. We're happy to follow up with an in-person presentation. 
 
 ## Week 15: July 9 to July 14
-Coming soon
+* We got some great feedback from you all during the check-in and made a list of issues we're addressing: 
+  * Feedback on search filters at the top of the results page
+  * Filter for "with results" more apparent on results page
+  * Consider excluding "enrolling by invitation" from recruiting?
+  * Give people a way to get to "advanced search" from search results page
+  * How advanced search queries will be displayed at top of the page
+  * Sort by relevance/newest
+  * Download feature to search results page
+  * How to add or remove columns on search results page
 
 ## Week 14: July 3 to July 7
 * Determined that there will likely be enough money in the budget to continue to provide front-end support to the dev team while they implement the recommendations that will come out of this second phase of work. We're still figuring out exactly what that will look like.
 * Due to the short week and cancellation of a few scheduled interviews, we weren't able to talk to as many users as we had planned. We'll write up our findings once we've had a chance to reschedule the missed interviews next week.
 * Designed new concepts to test for the search results page and study record detail pages
 * Iterated on the home page design based on user feedback
-* Researcher third-party mapping services. 
+* Researched third-party mapping services. 
 
 ## Week 13: June 26 to June 30
 * Finished synthesizing results of last week's interviews
