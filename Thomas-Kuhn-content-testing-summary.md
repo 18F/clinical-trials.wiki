@@ -1,4 +1,4 @@
-Our Thomas Kuhn research sprint was from June 12 to June 23, 2017. During these two weeks, we focused on content testing.   
+Our Thomas Kuhn research sprint was from June 12 to June 23, 2017. During these two weeks, we conducted both general user experience interviews and content focuses sessions.
 
 In part one of our interviews, we tested the current homepage and the disclaimer. In part two of our interviews, we showed participants a new concept for the homepage and asked them how their understanding of ClinicalTrials.gov had changed.
 
