@@ -11,7 +11,7 @@ This engagement is focused on:
 
 ## Research
 
-Our two-week sprints are named after famous individuals in the medical field. We still have a lot of questions about what's working and not working on the current site. In order to cover a lot of ground, we will try to do user interviews every week. One week is reserved for general user experience research and the other for content testing. 
+Our two-week sprints are named after famous individuals in the medical field. We still have a lot of questions about what's working and not working on the current site, and how to develop our prototypes. In order to cover a lot of ground, we will try to do user interviews every week. One week is reserved for general user experience research and the other for content testing. 
 
 ## Sprints
 Each sprint has it's own page with our research plan, results, and recommendations.
