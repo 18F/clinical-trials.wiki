@@ -15,7 +15,7 @@ _We recognize the limitations of this very small sample size. Unfortunately, we 
 * Remote with screen sharing
 
 ### Materials
-Script 
+* [Script](https://github.com/18F/clinical-trials/wiki/Study-record-detail-page-content-test-script)
 * [Prototype study record detail page](https://gsa.invisionapp.com/share/Z3CGG92C7#/screens/243832217)
 * Current [ClinicalTrials.gov](https://clinicaltrials.gov/)
 
