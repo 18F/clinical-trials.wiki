@@ -1,9 +1,9 @@
 During this sprint, we focused on the study record detail page. 
 
 ### Hypotheses tested
-* Do the changes we’ve made to the study record detail page help people understand what they are looking at? 
-* Do the changes we’ve made to the study record detail page answer people’s key questions? 
-* Do the changes we've made communicate that studies are not always evaluated by the federal government or NIH?
+* Do the changes we’ve made to the study record detail page help people understand what they are looking at? Yes and no.
+* Do the changes we’ve made to the study record detail page answer people’s key questions? Yes and no.
+* Do the changes we've made communicate that studies are not always evaluated by the federal government or NIH? Yes!
 
 ### Participants
 Two patients
@@ -15,7 +15,9 @@ _We recognize the limitations of this very small sample size. Unfortunately, we 
 * Remote with screen sharing
 
 ### Materials
-
+Script 
+* [Prototype study record detail page](https://gsa.invisionapp.com/share/Z3CGG92C7#/screens/243832217)
+* Current [ClinicalTrials.gov](https://clinicaltrials.gov/)
 
 ## Do the changes we’ve made to the study record detail page help people understand what they are looking at? 
 Both participants commented that changes to the prototype were helpful for the more layman user. 
