@@ -7,7 +7,8 @@ During this sprint, we focused on the study record detail page.
 
 ### Participants
 Two patients
-_We recognize the limitations of this very small sample size. Unfortunately, we had a number of interviews we had to reschedule. However, we wanted to document what we learned from these two users. 
+
+_We recognize the limitations of this very small sample size. Unfortunately, we had a number of interviews we had to reschedule. However, we wanted to document what we learned from these two users._
 
 ### Methods
 * 45 minute interviews 
