@@ -1,5 +1,7 @@
 ## Week 17: July 24 to July 28 (end of ten-week continuation)
-Coming soon
+* The majority of the 18F team rolled of the project on Friday. 
+* Our front-end designer and engineer will support the dev team as they continue to implement changes to ClinicalTrials.gov. * We've been talking about additional funding to have even more time on this project through the end of the fiscal year. 
+* We plan is to deliver the final report which details our recommendations for changes to the site by the end of this week. 
 
 ## Week 16: July 17 to July 21
 * Wrapped up our final week of user interviews. We talked to 20 people over 24 sessions during this phase of work. 
